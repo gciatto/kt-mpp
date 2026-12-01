@@ -1,3 +1,9 @@
+## [6.1.7](https://github.com/gciatto/kt-mpp/compare/6.1.6...6.1.7) (2026-12-01)
+
+### Bug Fixes
+
+* refresh bundled Node.js version fallback list ([5d8e376](https://github.com/gciatto/kt-mpp/commit/5d8e37685513c4d8c0c8fe2ce2883353fa201e0e))
+
 ## [6.1.6](https://github.com/gciatto/kt-mpp/compare/6.1.5...6.1.6) (2026-11-27)
 
 ### Dependency updates
