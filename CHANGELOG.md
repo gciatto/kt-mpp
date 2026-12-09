@@ -1,3 +1,22 @@
+## [6.1.8](https://github.com/gciatto/kt-mpp/compare/6.1.7...6.1.8) (2026-12-09)
+
+### Dependency updates
+
+* **deps:** update dependency io.github.classgraph:classgraph to v4.8.201 ([2c43585](https://github.com/gciatto/kt-mpp/commit/2c435852a6d36193983095fecdf0e094989a5d92))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([217dfd3](https://github.com/gciatto/kt-mpp/commit/217dfd3b21577d3271de47bf84567c96df25309c))
+* **deps:** update ktlint to v15 ([0f58b9c](https://github.com/gciatto/kt-mpp/commit/0f58b9c87373ce8fd642ad5e99f357c37ac5d781))
+* **deps:** update node.js to 26.14 ([d89370f](https://github.com/gciatto/kt-mpp/commit/d89370f9535888fa442342d48575c81612f6a7cf))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([937363d](https://github.com/gciatto/kt-mpp/commit/937363d167677ee8226dfafd445af964edf49b67))
+* **deps:** update publishoncentral to v9.3.4 ([d58b832](https://github.com/gciatto/kt-mpp/commit/d58b8322f8cc3b9669752c72934e94b0ea5cdef8))
+
+### Documentation
+
+* **deps:** update dokka to v2.3.1 ([afdc7f7](https://github.com/gciatto/kt-mpp/commit/afdc7f77f6d93f840e58a961bd4b2a5d4ad78035))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([a2f54d5](https://github.com/gciatto/kt-mpp/commit/a2f54d5aaf268bd465c84de27c86a5794ee034c6))
+
 ## [6.1.7](https://github.com/gciatto/kt-mpp/compare/6.1.6...6.1.7) (2026-12-01)
 
 ### Bug Fixes
