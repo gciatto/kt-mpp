@@ -1,3 +1,13 @@
+## [6.1.9](https://github.com/gciatto/kt-mpp/compare/6.1.8...6.1.9) (2026-12-11)
+
+### Dependency updates
+
+* **core-deps:** update gradle to v9.9.4 ([91f27bb](https://github.com/gciatto/kt-mpp/commit/91f27bba60f4c716092792f085fba7d7618b1e39))
+* **deps:** update ktlint to v15.0.1 ([1f47d9b](https://github.com/gciatto/kt-mpp/commit/1f47d9b1d4fa48ef6ede62748bfd47f195887434))
+* **deps:** update node.js to 26.15 ([bb5cdd5](https://github.com/gciatto/kt-mpp/commit/bb5cdd5629b132318ded6000a58c36a69bafb1ce))
+* **deps:** update publishoncentral to v9.3.5 ([0aa9392](https://github.com/gciatto/kt-mpp/commit/0aa93924b38bf2f44e0411eb15e1f14852525ab4))
+* **deps:** update publishoncentral to v9.3.6 ([7ce5b6b](https://github.com/gciatto/kt-mpp/commit/7ce5b6b815b38359dc4c0f543e913e05cd35c98e))
+
 ## [6.1.8](https://github.com/gciatto/kt-mpp/compare/6.1.7...6.1.8) (2026-12-09)
 
 ### Dependency updates
