@@ -1,3 +1,27 @@
+## [6.1.10](https://github.com/gciatto/kt-mpp/compare/6.1.9...6.1.10) (2027-01-01)
+
+### Dependency updates
+
+* **deps:** update dependency io.github.classgraph:classgraph to v4.8.202 ([76be956](https://github.com/gciatto/kt-mpp/commit/76be9565346119fd023b9a88ff7d9608fa49607a))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.162 ([4869e88](https://github.com/gciatto/kt-mpp/commit/4869e88f540b942aeb36ff95e36f6d4120403f06))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.163 ([11fcef9](https://github.com/gciatto/kt-mpp/commit/11fcef9ac878ab303ebf14a19bdcaf35e1a95608))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.166 ([6cfbaf6](https://github.com/gciatto/kt-mpp/commit/6cfbaf6b4c52c4c3a71fd39c3a125e228f6f2149))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.167 ([0221254](https://github.com/gciatto/kt-mpp/commit/0221254b2d427aed19c29003c2fcb2e5620a9113))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.168 ([bdfb0fc](https://github.com/gciatto/kt-mpp/commit/bdfb0fc0ae2c1baf497696045dfe4d4313f429aa))
+* **deps:** update kotest to v6.3.0 ([835fa2c](https://github.com/gciatto/kt-mpp/commit/835fa2ccb66d38bc6c86cb979fb1a3462af69cf3))
+* **deps:** update plugin kotlin-qa to v1.11.5 ([9bec828](https://github.com/gciatto/kt-mpp/commit/9bec8289bd1bc9f846af19dfb2302728d6d37560))
+* **deps:** update publishoncentral to v9.4.0 ([d909674](https://github.com/gciatto/kt-mpp/commit/d909674024d967b2dc875571f669591bf4225315))
+
+### Bug Fixes
+
+* refresh bundled Node.js version fallback list ([40229d0](https://github.com/gciatto/kt-mpp/commit/40229d011fd13e97f57bdfb5b6bd60dde86debce))
+
+### Build and continuous integration
+
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.53 ([dc82376](https://github.com/gciatto/kt-mpp/commit/dc823760bd074da71a374ed5324218c69a0092a3))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.54 ([2af97bf](https://github.com/gciatto/kt-mpp/commit/2af97bfc58eb3276eca6c40338c387155df976f2))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.1.0 ([328cb2b](https://github.com/gciatto/kt-mpp/commit/328cb2bb9530a56718f13fd6c373c19c5f1be06e))
+
 ## [6.1.9](https://github.com/gciatto/kt-mpp/compare/6.1.8...6.1.9) (2026-12-11)
 
 ### Dependency updates
